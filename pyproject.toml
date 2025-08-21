@@ -1,0 +1,10 @@
+[project]
+name = "market-data-pipeline-demo"
+version = "0.1.0"
+description = "Privacy-safe demo of a market/Web3 ETL"
+authors = [{name="Your Name", email="you@example.com"}]
+requires-python = ">=3.10"
+dependencies = ["pandas", "pyarrow", "requests"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "mypy"]

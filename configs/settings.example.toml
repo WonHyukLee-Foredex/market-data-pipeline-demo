@@ -1,0 +1,6 @@
+[etl]
+# Example settings file. Copy to settings.toml and fill in as needed.
+base_dir = "data"
+
+[apis]
+# Only public/demo endpoints here. Do not put secrets in this repo.
